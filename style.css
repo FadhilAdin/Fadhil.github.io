@@ -1,0 +1,297 @@
+/* Reset dan dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+
+
+/* Container utama */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+section {
+    padding: 80px 0;
+}
+
+/* Header dan Navigasi */
+header {
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu li {
+    margin-left: 25px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    padding: 5px 0;
+    position: relative;
+}
+
+.nav-menu a:hover {
+    color: #2ecc71;
+}
+
+.nav-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #2ecc71;
+    transition: all 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
+
+/* Banner Utama */
+.banner {
+    background-image: url('https://liburasik.com/wp-content/uploads/2023/05/Jembatan-Ampera-Jadi-Simbol-Kebanggaan-Masyarakat-Palembang.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    margin-top: 80px;
+    position: relative;
+}
+
+/* Efek overlay gelap agar teks terlihat */
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.banner .isi {
+    position: relative;
+    z-index: 1;
+}
+
+.info {
+    display: inline-block;
+    background-color: #2ecc71;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.info:hover {
+    background-color: #27ae60;
+    transform: translateY(-3px);
+}
+
+/* Tentang Palembang */
+.isi h1 {
+    font-weight: 700;
+    font-size: 40px;
+    color: #2c3e50;
+}
+
+.isi p {
+    padding-left: 30px;
+    padding-right: 35px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.foto1 img {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Grid layout umum */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* Kartu wisata */
+.wisata-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.wisata-item {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    background: #fff;
+    padding-bottom: 15px;
+}
+
+.wisata-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.wisata-item h3 {
+    text-align: center;
+    margin: 10px 0;
+    color: #2c3e50;
+}
+
+.wisata-item p {
+    text-align: center;
+    padding: 0 15px;
+    color: #555;
+    font-size: 14px;
+}
+
+.wisata-item:hover {
+    transform: translateY(-8px);
+}
+
+#gubernur-terbaik .gubernur-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+#gubernur-terbaik {
+text-align: center;
+}
+
+#gubernur-terbaik .gubernur-item img {
+  width: 100%;
+  height: 240px;        
+  object-fit: cover;      
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+#gubernur-terbaik .gubernur-item h3 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+#gubernur-terbaik .gubernur-item p {
+  font-size: 14px;
+  color: #555;
+}
+
+#gubernur-terbaik .gubernur-item img:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+/* Formulir kontak */
+.card{
+    border: 1px solid black ;
+    border-radius : 10px;
+    padding : 10px;
+    margin-left :10%;
+    margin-right :10%;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(46, 204, 113, 0.3);
+    border-color: #2ecc71;
+}
+
+.submit {
+    display: inline-block;
+    background-color: #2ecc71;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background-color: #27ae60;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #f8f8f8;
+    color: #555;
+}
